@@ -1,0 +1,2 @@
+[console_scripts]
+oracle-mcp = oracle_mcp.server:main
