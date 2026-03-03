@@ -1,9 +1,0 @@
-pyproject.toml
-oracle_mcp/__init__.py
-oracle_mcp/server.py
-oracle_mcp.egg-info/PKG-INFO
-oracle_mcp.egg-info/SOURCES.txt
-oracle_mcp.egg-info/dependency_links.txt
-oracle_mcp.egg-info/entry_points.txt
-oracle_mcp.egg-info/requires.txt
-oracle_mcp.egg-info/top_level.txt

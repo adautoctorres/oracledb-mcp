@@ -1,8 +1,0 @@
-Metadata-Version: 2.4
-Name: oracle-mcp
-Version: 0.1.0
-Summary: MCP server for read-only Oracle database access
-Requires-Python: >=3.10
-Requires-Dist: mcp[cli]>=1.0
-Requires-Dist: oracledb>=2.0
-Requires-Dist: python-dotenv>=1.0

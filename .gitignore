@@ -1,2 +1,10 @@
 .env
 .venv
+.mcp*
+settings.local.json
+__pycache__'
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.egg-info

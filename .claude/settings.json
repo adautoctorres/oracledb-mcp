@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(python3:*)",
+      "Bash(.venv/bin/pip install:*)",
+      "Bash(.venv/bin/python:*)",
+      "Bash(claude mcp:*)",
+      "mcp__oracle-readonly__list_schemas",
+      "mcp__oracle-readonly__execute_query",
+      "mcp__oracle-readonly__describe_table"
+    ]
+  }
+}

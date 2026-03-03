@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "oracle-mcp"
+name = "oracledb-mcp"
 version = "0.1.0"
 description = "MCP server for read-only Oracle database access"
 requires-python = ">=3.10"
@@ -14,8 +14,8 @@ dependencies = [
 ]
 
 [project.scripts]
-oracle-mcp = "oracle_mcp.server:main"
+oracledb-mcp = "oracledb_mcp.server:main"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["oracle_mcp*"]
+include = ["oracledb_mcp*"]

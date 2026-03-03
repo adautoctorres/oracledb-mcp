@@ -16,7 +16,7 @@ ORACLE_MAX_ROWS = int(os.getenv("ORACLE_MAX_ROWS", "500"))
 
 # Thin mode is the default in python-oracledb — no Oracle Client installation needed.
 
-mcp = FastMCP("oracle-readonly")
+mcp = FastMCP("oracledb-mcp")
 
 _FORBIDDEN = re.compile(
     r"\b(INSERT|UPDATE|DELETE|DROP|CREATE|ALTER|TRUNCATE|MERGE|EXECUTE|EXEC|CALL)\b",
